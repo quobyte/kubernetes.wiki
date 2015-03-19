@@ -42,7 +42,7 @@ Then start registry, metadata, and data service and a webconsole:
 
     QUOBYTE_SERVICE=data QUOBYTE_RPC_PORT=12347 QUOBYTE_HTTP_PORT=12348 ./run.sh
 
-    QUOBYTE_SERVICE=webconsole QUOBYTE_RPC_PORT=12341 QUOBYTE_HTTP_PORT=9999 QUOBYTE_WEBCONSOLE_PORT=12340 ./run.sh
+    QUOBYTE_SERVICE=webconsole QUOBYTE_WEBCONSOLE_PORT=12340 ./run.sh
 
 ### Play!
 
